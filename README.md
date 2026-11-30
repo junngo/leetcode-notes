@@ -1,0 +1,52 @@
+# LeetCode Notes
+
+My LeetCode solutions in **Python** and **Rust**.
+
+## Structure
+
+```
+.
+├── README.md                 # Solved problem index (this file)
+├── python/
+│   ├── pyproject.toml
+│   └── problems/
+│       └── p0001_two_sum.py  # Solution + tests in one file
+├── rust/
+│   ├── Cargo.toml
+│   └── src/
+│       ├── lib.rs
+│       └── problems/
+│           ├── mod.rs        # Register each problem module here
+│           └── p0001_two_sum.rs
+└── templates/                # Copy these when starting a new problem
+    ├── python.py
+    └── rust.rs
+```
+
+### Naming convention
+
+`p<4-digit number>_<snake_case_title>` — e.g. `p0001_two_sum.py`, `p0001_two_sum.rs`.
+
+## Running tests
+
+```bash
+# Python
+cd python && uv run pytest              # all
+cd python && uv run pytest problems/p0001_two_sum.py
+
+# Rust
+cd rust && cargo test                   # all
+cd rust && cargo test p0001             # one problem
+```
+
+## Adding a new problem
+
+1. Copy `templates/python.py` → `python/problems/pXXXX_title.py`
+2. Copy `templates/rust.rs` → `rust/src/problems/pXXXX_title.rs`, then add `pub mod pXXXX_title;` to `rust/src/problems/mod.rs`
+3. Add a row to the table below
+
+## Solved Problems
+
+| # | Title | Difficulty | Topics | Python | Rust | Notes |
+|---|-------|------------|--------|:------:|:----:|-------|
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [✅](python/problems/p0001_two_sum.py) | [✅](rust/src/problems/p0001_two_sum.rs) | One-pass hash map, O(n) |
