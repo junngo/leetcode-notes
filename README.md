@@ -51,3 +51,4 @@ cd rust && cargo test p0001             # one problem
 |---|-------|------------|--------|:------:|:----:|-------|
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [✅](python/problems/p0001_two_sum.py) | [✅](rust/src/problems/p0001_two_sum.rs) | One-pass hash map, O(n) |
 | 0125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | [✅](python/problems/p0125_valid_palindrome.py) | [✅](rust/src/problems/p0125_valid_palindrome.rs) | Filter alnum + reverse compare, O(n) |
+| 0344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String | [✅](python/problems/p0344_reverse_string.py) | [✅](rust/src/problems/p0344_reverse_string.rs) | Two-pointer swap in-place, O(n) / O(1) |
